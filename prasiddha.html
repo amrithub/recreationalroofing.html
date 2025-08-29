@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recreational Roofing | Roof Restorations Australia</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: url('https://picsum.photos/1920/1080?roof') no-repeat center center/cover;
+      height: 100vh;
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background-attachment: fixed;
+    }
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+    header p {
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin: auto;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    }
+    header button {
+      margin-top: 25px;
+      padding: 14px 28px;
+      font-size: 1rem;
+      background: #ff9800;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    header button:hover {
+      background: #e68900;
+    }
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.2rem;
+      color: #222;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .service {
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: #f9f9f9;
+      transition: 0.3s;
+    }
+    .service:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .why {
+      background: #f4f4f4;
+      padding: 50px 30px;
+      border-radius: 12px;
+    }
+    .why ul {
+      list-style: none;
+      padding: 0;
+    }
+    .why li {
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+      padding-left: 25px;
+      position: relative;
+    }
+    .why li::before {
+      content: "✔";
+      color: #ff9800;
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+    form input, form textarea {
+      padding: 12px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    form button {
+      background: #ff9800;
+      border: none;
+      padding: 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      color: white;
+      transition: 0.3s;
+    }
+    form button:hover {
+      background: #e68900;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header id="home">
+    <h1>RECREATIONAL ROOFING</h1>
+    <p>Roof Cleaning • Leak Repairs • Pointing • Painting • Restorations & More  
+    <br>Trusted Roofing Experts Across Australia – Fully Insured & Accredited</p>
+    <button onclick="scrollToSection('services')">Explore Our Services</button>
+  </header>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Roof Cleaning</h3>
+        <p>Remove dirt, moss, and debris to keep your roof in top condition.</p>
+      </div>
+      <div class="service">
+        <h3>Leak Repairs & Pointing</h3>
+        <p>Fix leaks fast with expert pointing and repair solutions.</p>
+      </div>
+      <div class="service">
+        <h3>Roof Painting</h3>
+        <p>Protect and enhance your roof with premium quality coatings.</p>
+      </div>
+      <div class="service">
+        <h3>Roof Restorations</h3>
+        <p>Extend your roof’s life with full restorations backed by 10–12 years warranty.</p>
+      </div>
+      <div class="service">
+        <h3>Roof Replacements</h3>
+        <p>Licensed, insured and accredited team delivering reliable replacements nationwide.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why">
+    <h2>Why Choose Recreational Roofing?</h2>
+    <div class="why">
+      <ul>
+        <li>Over 7 years of proven service with zero bad reviews</li>
+        <li>150+ years of combined roofing experience</li>
+        <li>Fully licensed, insured & members of HIA, ARCA, MBA, MRTSA</li>
+        <li>10–12 year workmanship warranty</li>
+        <li>Trusted across NSW, QLD, ACT and beyond</li>
+        <li>Custom telehandler fleet for tight access sites</li>
+        <li>Professionalism, clear communication & quality results</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Recreational Roofing | Serving QLD, NSW, ACT & Beyond | Call: 0400 123 456</p>
+  </footer>
+
+  <script>
+    // Smooth Scroll
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Simple Contact Form Handling
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Thank you, " + document.getElementById("name").value + "! We'll contact you shortly.");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
